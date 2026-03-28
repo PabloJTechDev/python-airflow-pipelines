@@ -1,0 +1,31 @@
+order_id,customer_name,product,quantity,unit_price,date,region
+1001,Juan Pérez,Laptop,1,899990,2024-01-15,north
+1002,María García,Audífonos Bluetooth,2,49990,2024-01-16,south
+1003,Carlos Muñoz,Monitor 27",1,349990,2024-01-17,central
+1004,Ana López,Teclado Mecánico,1,89990,2024-01-18,north
+1005,Pedro Soto,Mouse Gamer,3,29990,2024-01-19,south
+1006,Claudia Rojas,Webcam HD,2,45990,2024-01-20,central
+1007,Diego Fernández,Laptop,1,1299990,2024-01-21,north
+1008,Sofía Martínez,Tablet,1,299990,2024-01-22,south
+1009,Roberto Silva,Impresora,1,189990,2024-01-23,central
+1010,Valentina Díaz,Audífonos Bluetooth,4,49990,2024-01-24,north
+1011,Andrés Morales,SSD 1TB,2,69990,2024-01-25,south
+1012,Camila Reyes,Monitor 27",1,349990,2024-01-26,central
+1013,Felipe Torres,Teclado Mecánico,2,89990,2024-01-27,north
+1014,Isabella Vargas,Laptop,1,799990,2024-01-28,south
+1015,Matías Herrera,Silla Gamer,1,259990,2024-01-29,central
+1016,Francisca Núñez,Mouse Gamer,2,29990,2024-01-30,north
+1017,Tomás Espinoza,Webcam HD,1,45990,2024-02-01,south
+1018,Javiera Castro,Tablet,2,299990,2024-02-02,central
+1019,Nicolás Guzmán,SSD 1TB,1,69990,2024-02-03,north
+1020,Constanza Araya,Laptop,1,1099990,2024-02-04,south
+1021,Sebastián Bravo,Audífonos Bluetooth,3,49990,2024-02-05,central
+1022,Martina Fuentes,Impresora,1,189990,2024-02-06,north
+1023,Ignacio Paredes,Monitor 27",2,349990,2024-02-07,south
+1024,Antonia Vega,Teclado Mecánico,1,89990,2024-02-08,central
+1025,Gabriel Salazar,Mouse Gamer,5,29990,2024-02-09,north
+1026,Emilia Contreras,Silla Gamer,1,259990,2024-02-10,south
+1027,Benjamín Olivares,Laptop,1,899990,2024-02-11,central
+1028,Isidora Pizarro,Webcam HD,3,45990,2024-02-12,north
+1029,Lucas Sandoval,Tablet,1,299990,2024-02-13,south
+1030,Amanda Figueroa,SSD 1TB,2,69990,2024-02-14,central

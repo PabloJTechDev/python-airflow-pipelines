@@ -1,0 +1,21 @@
+id,name,email,city,signup_date,total_purchases
+1,Carlos Muñoz,carlos.munoz@email.com,Santiago,2023-05-10,15
+2,María García,maria.garcia@email.com,Valparaíso,2023-06-15,8
+3,Juan Pérez,juan.perez@email.com,Concepción,2023-07-20,22
+4,Ana López,ana.lopez@email.com,Santiago,2023-08-01,5
+5,Pedro Soto,pedro.soto@email.com,Temuco,2023-08-15,12
+6,Claudia Rojas,claudia.rojas@email.com,Antofagasta,2023-09-02,3
+7,Diego Fernández,diego.fernandez@email.com,Santiago,2023-09-18,19
+8,Sofía Martínez,sofia.martinez@email.com,Viña del Mar,2023-10-05,7
+9,Roberto Silva,roberto.silva@email.com,La Serena,2023-10-20,11
+10,Valentina Díaz,valentina.diaz@email.com,Santiago,2023-11-01,25
+11,Andrés Morales,andres.morales@email.com,Rancagua,2023-11-15,4
+12,Camila Reyes,camila.reyes@email.com,Iquique,2023-12-01,9
+13,Felipe Torres,felipe.torres@email.com,Santiago,2023-12-15,16
+14,Isabella Vargas,isabella.vargas@email.com,Puerto Montt,2024-01-02,2
+15,Matías Herrera,matias.herrera@email.com,Talca,2024-01-10,6
+16,Francisca Núñez,francisca.nunez@email.com,Santiago,2024-01-20,14
+17,Tomás Espinoza,tomas.espinoza@email.com,Arica,2024-02-01,1
+18,Javiera Castro,javiera.castro@email.com,Santiago,2024-02-10,10
+19,Nicolás Guzmán,nicolas.guzman@email.com,Osorno,2024-02-15,8
+20,Constanza Araya,constanza.araya@email.com,Santiago,2024-03-01,20
